@@ -19,7 +19,7 @@ gcc gal_pot_sim_mpi.c -o gal_pot_sim_mpi -lm && ./gal_pot_sim_mpi
 ```
 
 ## 結果
-![Enclosed mass](results/num_dens_map.png)
+![Enclosed mass](../results/num_dens_map.png)
 銀河の典型的な性質を表す結果を得られた。ただし渦状腕のような構造を解析する趣旨であれば本シミュレーションの近似の範囲で扱うことはできないことがわかった。
 
 ## 工夫点
